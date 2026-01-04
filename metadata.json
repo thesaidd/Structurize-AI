@@ -1,0 +1,8 @@
+{
+  "name": "Structurize AI",
+  "description": "An intelligent data engineering tool that converts unstructured text, messy logs, and conversational data into clean, normalized JSON datasets using Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
